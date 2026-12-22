@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log out</title>
+</head>
+<body>
+    <a id="back" href="interface.html">Main Page</a>
+    <div id="container">
+        <h1>Log out</h1>
+        <h13>Type your password to permamently delete your account. <span id="warning">You will not be able to recover it.</span></h13>
+        <form id="passwordForm">
+            <label for="text">Password:  </label>
+            <input type="text" placeholder="Type your password" id="password">
+        </form>     
+        <button id="submit">Submit</button>
+    </div>
+    <style>
+        body {
+            padding: 200px;
+            background-color: #17b341;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-weight: 900;
+        }
+        #back {
+            text-decoration: none;
+            display: flex;
+            justify-content: flex-start;
+            align-items: baseline;
+            margin-bottom: 20px;
+            color: #c2e31e;
+        }
+        #container {
+            color: aquamarine;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background-color: #912c48;
+            border-radius: 40px;
+            border: none;
+            padding: 30px;
+        }
+        #warning {
+            color: red;
+        }
+        #passwordForm {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 12px;
+            margin: 20px;
+            gap: 10px;
+        }
+        #passwordForm input {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 5px;
+            border-radius: 20px;
+            border: none;
+            transition: transform 0.5s ease;
+        }
+        #passwordForm input:hover {
+            transform: scale(1.03);
+        }
+        #submit {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            width: 50%;
+            height: 60px;
+            border-radius: 40px;
+            border: none;
+            background-color: #5b1ab8;
+            transition: transform 0.2s ease;
+        }
+        #submit:hover {
+            transform: scale(1.05);
+        }
+        #submit:active {
+            transform: scale(1.10);
+        }
+    </style>
+</body>
+</html>

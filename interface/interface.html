@@ -6,18 +6,41 @@
     <title>Document</title>
 </head>
 <style>
+    body {
+        background-color: #2b40c4;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: bold;
+        padding: 0px 200px;
+        padding-bottom: 100px;
+    }
     #topstuff {
         display: flex;
         justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        color: #16f0d3;
     }
     #topstuff a {
         text-decoration: none;
         color: red;
     }
-    #forum1 {
+    #topstuff button {
+        border-radius: 20px;
+        border-color: #3a07a8;
+        background: #16f0d3;
+        color: #a8077d;
+    }
+    .forum {
         display: flex;
+        justify-content: center;
         flex-direction: column;
         margin-top: 40px;
+        background-color: #32ba20;
+        padding: 10px;
+        border-radius: 15px;
+        border: none;
+        
     }
     img {
         width: 200px;
@@ -30,30 +53,45 @@
         text-decoration: none;
         gap: 2px;
     }
+    .usertopicspace {
+        gap: 0px;
+    }
+    #cool_line {
+        width: 100%;
+    }
 </style>
 <body>
     <div id="topstuff">
         <p>Logged in as trachendo | Welcome!</p>
-        <p>FOrum name</p>
-        <a href="wake,eu">Log out</a>
+        <p>Trachum</p> <!-- inspired by trachendo and forum = trachum -->
+        <a href="log_out.html"><button>Log out</button></a><br>
+        <hr id="cool_line">
     </div><br>
+    <div class="forums">
 
-    <a class="clickForum" href="coolforum.html">
-        <div id="forum1">
-            <h5>coolguy53</h5>
-            <h1>Hot take: Could Patrick Jane catch Kira?</h1>
-            <p>I believe he can! Here's why.</p>
-            <img src="bro.png" alt="Patrick Jane">
-        </div>
-    </a>
+    
+        <a class="clickForum" href="coolforum.html">
+            <div class="forum">
+                <div class="usertopicspace">
+                    <h5>coolguy53</h5>
+                    <h1>Hot take: Could Patrick Jane catch Kira?</h1>
+                    <p>I believe he can! Here's why.</p>
+                </div>
+               
+                <img src="bro.png" alt="Patrick Jane">
+            </div>
+        </a>
 
-    <a class="clickForum" href="coolforum.html">
-        <div id="forum2">
-            <h5>trachendo</h5>
-            <h1>best picture of jane</h1>
-            <p>ikr</p>
-            <img src="bro.png" alt="Patrick Jane">
-        </div>
-    </a>
+        <a class="clickForum" href="coolforum.html">
+            <div class="forum">
+                <div class="usertopicspace">
+                    <h5>trachendo</h5>
+                    <h1>best picture of jane</h1>
+                    <p>ikr</p>
+                </div>    
+                <img src="bro.png" alt="Patrick Jane">
+            </div>
+        </a>
+    </div>
 </body>
 </html>
