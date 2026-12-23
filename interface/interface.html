@@ -4,67 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="interface.css">
 </head>
-<style>
-    body {
-        background-color: #2b40c4;
-        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-        font-weight: bold;
-        padding: 0px 200px;
-        padding-bottom: 100px;
-    }
-    #topstuff {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-direction: row;
-        flex-wrap: wrap;
-        color: #16f0d3;
-    }
-    #topstuff a {
-        text-decoration: none;
-        color: red;
-    }
-    #topstuff button {
-        border-radius: 20px;
-        border-color: #3a07a8;
-        background: #16f0d3;
-        color: #a8077d;
-    }
-    .forum {
-        display: flex;
-        justify-content: center;
-        flex-direction: column;
-        margin-top: 40px;
-        background-color: #32ba20;
-        padding: 10px;
-        border-radius: 15px;
-        border: none;
-        
-    }
-    img {
-        width: 200px;
-        height: 100px;
-    }
-    .clickForum {
-        display: flex;
-        align-items: center;
-        color: black;
-        text-decoration: none;
-        gap: 2px;
-    }
-    .usertopicspace {
-        gap: 0px;
-    }
-    #cool_line {
-        width: 100%;
-    }
-</style>
 <body>
     <div id="topstuff">
-        <p>Logged in as trachendo | Welcome!</p>
+        <p>Logged in as <span id="finalusername"></span> | Welcome!</p>
         <p>Trachum</p> <!-- inspired by trachendo and forum = trachum -->
-        <a href="log_out.html"><button>Log out</button></a><br>
+        <a href="delete/delete.html"><button>Delete</button></a><br>
+        <a href="logout/logout.html"><button>Log out</button></a><br>
+
         <hr id="cool_line">
     </div><br>
     <div class="forums">
@@ -78,7 +26,7 @@
                     <p>I believe he can! Here's why.</p>
                 </div>
                
-                <img src="bro.png" alt="Patrick Jane">
+                <img src="assets/bro.png" alt="Patrick Jane">
             </div>
         </a>
 
@@ -89,9 +37,10 @@
                     <h1>best picture of jane</h1>
                     <p>ikr</p>
                 </div>    
-                <img src="bro.png" alt="Patrick Jane">
+                <img src="assets/bro.png" alt="Patrick Jane">
             </div>
         </a>
     </div>
+    <script src="signup.js"></script>
 </body>
 </html>

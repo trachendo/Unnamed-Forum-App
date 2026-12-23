@@ -1,0 +1,53 @@
+ body {
+        background-color: #2b40c4;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: bold;
+        padding: 0px 200px;
+        padding-bottom: 100px;
+    }
+    #topstuff {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        color: #16f0d3;
+    }
+    #topstuff a {
+        text-decoration: none;
+        color: red;
+    }
+    #topstuff button {
+        border-radius: 20px;
+        border-color: #3a07a8;
+        background: #16f0d3;
+        color: #a8077d;
+    }
+    .forum {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        margin-top: 40px;
+        background-color: #32ba20;
+        padding: 10px;
+        border-radius: 15px;
+        border: none;
+        
+    }
+    img {
+        width: 200px;
+        height: 100px;
+    }
+    .clickForum {
+        display: flex;
+        align-items: center;
+        color: black;
+        text-decoration: none;
+        gap: 2px;
+    }
+    .usertopicspace {
+        gap: 0px;
+    }
+    #cool_line {
+        width: 100%;
+    }
