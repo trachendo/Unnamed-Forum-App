@@ -36,5 +36,5 @@ account_submit.onclick = function createAccount() {
     // and password in a database
 
     localStorage.setItem("username", username_box.value);
-    location.href = "../interface.html";
+    location.href = "interface.html";
 }

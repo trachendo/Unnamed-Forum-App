@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="interface.css">
+</head>
+<body>
+    <div id="topstuff">
+        <p>Trachum</p> <!-- inspired by trachendo and forum = trachum -->
+        <a href="index.html"><button>Sign up</button></a><br>
+
+        <hr id="cool_line">
+    </div><br>
+    <div class="forums">
+
+    
+        <a class="clickForum" href="coolforum.html">
+            <div class="forum">
+                <div class="usertopicspace">
+                    <h5>coolguy53</h5>
+                    <h1>Hot take: Could Patrick Jane catch Kira?</h1>
+                    <p>I believe he can! Here's why.</p>
+                </div>
+               
+                <img src="assets/bro.png" alt="Patrick Jane">
+            </div>
+        </a>
+
+        <a class="clickForum" href="coolforum.html">
+            <div class="forum">
+                <div class="usertopicspace">
+                    <h5>trachendo</h5>
+                    <h1>best picture of jane</h1>
+                    <p>ikr</p>
+                </div>    
+                <img src="assets/bro.png" alt="Patrick Jane">
+            </div>
+        </a>
+    </div>
+    <script>
+        document.getElementById("finalusername").textContent = localStorage.getItem("username");
+    </script>
+</body>
+</html>
